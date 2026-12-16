@@ -1541,11 +1541,16 @@
     .proj-showcase-list {
       display: flex;
       flex-direction: column;
+<<<<<<< Updated upstream
       gap: 64px;
+=======
+      gap: 48px;
+>>>>>>> Stashed changes
       margin-top: 24px;
     }
 
     .proj-showcase-row {
+<<<<<<< Updated upstream
       display: grid;
       grid-template-columns: minmax(300px, 430px) minmax(0, 1fr);
       gap: 36px;
@@ -1561,6 +1566,57 @@
       display: flex;
       flex-direction: column;
       gap: 14px;
+=======
+      position: relative;
+      display: grid;
+      grid-template-columns: minmax(290px, 415px) minmax(0, 1fr);
+      gap: 32px;
+      align-items: center;
+      padding: 28px;
+      border-radius: 16px;
+    }
+
+    .proj-showcase-row::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      background: color-mix(in srgb, var(--surf) 54%, transparent);
+      backdrop-filter: blur(18px) saturate(135%);
+      -webkit-backdrop-filter: blur(18px) saturate(135%);
+      border: 1px solid color-mix(in srgb, var(--line-strong) 55%, var(--line));
+      box-shadow:
+        0 20px 44px -26px rgba(15, 23, 42, 0.22),
+        inset 0 1px 0 color-mix(in srgb, #ffffff 60%, transparent);
+      pointer-events: none;
+      z-index: 0;
+      transition: border-color 0.28s ease, box-shadow 0.28s ease;
+    }
+
+    html[data-mode="developer"][data-theme="dark"] .proj-showcase-row::before {
+      background: color-mix(in srgb, var(--surf) 62%, transparent);
+      box-shadow:
+        0 24px 52px -24px rgba(2, 6, 23, 0.72),
+        inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    }
+
+    .proj-showcase-row:hover::before {
+      border-color: color-mix(in srgb, var(--a) 55%, var(--line));
+    }
+
+    .proj-left-sticky {
+      position: relative;
+      z-index: 1;
+      background: color-mix(in srgb, var(--surf) 68%, transparent);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+>>>>>>> Stashed changes
     }
 
     .proj-left-meta {
@@ -1582,12 +1638,21 @@
 
     .proj-preview-box {
       border: 1px solid var(--line);
+<<<<<<< Updated upstream
       background: var(--surf-2);
       padding: 18px;
       display: flex;
       flex-direction: column;
       gap: 14px;
       min-height: 180px;
+=======
+      border-radius: 10px;
+      background: color-mix(in srgb, var(--surf-2) 72%, transparent);
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+>>>>>>> Stashed changes
       justify-content: space-between;
     }
 
@@ -1614,6 +1679,7 @@
 
     .proj-preview-step {
       padding: 4px 8px;
+<<<<<<< Updated upstream
       border: 1px solid var(--line-strong);
       background: var(--surf);
     }
@@ -1622,6 +1688,18 @@
       padding: 12px 14px;
       border: 1px solid var(--line);
       background: var(--bg);
+=======
+      border-radius: 6px;
+      border: 1px solid color-mix(in srgb, var(--line-strong) 65%, var(--line));
+      background: color-mix(in srgb, var(--surf) 82%, transparent);
+    }
+
+    .proj-callout-strip {
+      padding: 11px 13px;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+      background: color-mix(in srgb, var(--bg) 72%, transparent);
+>>>>>>> Stashed changes
       font-family: var(--mono);
       font-size: 11.5px;
       line-height: 1.55;
@@ -1630,6 +1708,7 @@
 
     .proj-right-track {
       position: relative;
+<<<<<<< Updated upstream
       min-height: calc(var(--q-count, 4) * 56vh);
     }
 
@@ -1637,6 +1716,17 @@
       position: sticky;
       top: 68px;
       min-height: calc(100vh - 92px);
+=======
+      z-index: 1;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .proj-q-sticky {
+      position: relative;
+>>>>>>> Stashed changes
       display: flex;
       flex-direction: column;
       justify-content: center;
@@ -1667,8 +1757,14 @@
 
     .proj-q-pill {
       padding: 4px 10px;
+<<<<<<< Updated upstream
       border: 1px solid var(--line-strong);
       background: var(--surf);
+=======
+      border-radius: 6px;
+      border: 1px solid var(--line-strong);
+      background: color-mix(in srgb, var(--surf) 78%, transparent);
+>>>>>>> Stashed changes
       color: var(--mut);
       font-family: var(--mono);
       font-size: 10.5px;
@@ -1692,8 +1788,16 @@
       position: absolute;
       inset: 0 0 auto 0;
       padding: 26px 28px;
+<<<<<<< Updated upstream
       border: 1px solid var(--line);
       background: var(--surf);
+=======
+      border-radius: 12px;
+      border: 1px solid var(--line);
+      background: color-mix(in srgb, var(--surf) 74%, transparent);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+>>>>>>> Stashed changes
       opacity: 0;
       transform: translate3d(0, 26px, 0);
       pointer-events: none;
@@ -1711,6 +1815,10 @@
       transform: translate3d(0, 0, 0);
       pointer-events: auto;
       border-color: var(--line-strong);
+<<<<<<< Updated upstream
+=======
+      cursor: pointer;
+>>>>>>> Stashed changes
     }
 
     .proj-q-label {
@@ -3251,7 +3359,12 @@
       }
       .proj-showcase-row {
         grid-template-columns: 1fr;
+<<<<<<< Updated upstream
         gap: 20px;
+=======
+        gap: 22px;
+        padding: 20px 18px;
+>>>>>>> Stashed changes
       }
       .proj-left-sticky {
         position: static;
@@ -6279,10 +6392,20 @@
 
         this.items = this.rows.map((row) => {
           const track = row.querySelector("[data-proj-track]");
+<<<<<<< Updated upstream
           const cards = Array.from(row.querySelectorAll("[data-proj-q]"));
           const pills = Array.from(row.querySelectorAll("[data-proj-pill]"));
           const counter = row.querySelector("[data-proj-counter]");
           return { row, track, cards, pills, counter, activeIdx: 0, manualLockUntil: 0 };
+=======
+          const viewport = row.querySelector(".proj-q-viewport");
+          const cards = Array.from(row.querySelectorAll("[data-proj-q]"));
+          const pills = Array.from(row.querySelectorAll("[data-proj-pill]"));
+          const prevBtn = row.querySelector("[data-proj-prev]");
+          const nextBtn = row.querySelector("[data-proj-next]");
+          const counter = row.querySelector("[data-proj-counter]");
+          return { row, track, viewport, cards, pills, prevBtn, nextBtn, counter, activeIdx: 0, manualLockUntil: 0 };
+>>>>>>> Stashed changes
         });
 
         this.onScroll = this.requestUpdate.bind(this);
@@ -6321,6 +6444,7 @@
         });
 
         this.items.forEach((item) => {
+<<<<<<< Updated upstream
           item.pills.forEach((pill, idx) => {
             const onClick = () => {
               item.manualLockUntil = Date.now() + 900;
@@ -6329,6 +6453,41 @@
             pill.addEventListener("click", onClick);
             this.listeners.push(() => pill.removeEventListener("click", onClick));
           });
+=======
+          const stepTo = (nextIdx) => {
+            item.manualLockUntil = Date.now() + 2600;
+            const total = item.cards.length;
+            const wrapped = ((nextIdx % total) + total) % total;
+            this.setActive(item, wrapped);
+          };
+
+          item.pills.forEach((pill, idx) => {
+            const onClick = () => stepTo(idx);
+            pill.addEventListener("click", onClick);
+            this.listeners.push(() => pill.removeEventListener("click", onClick));
+          });
+
+          if (item.prevBtn) {
+            const onPrev = () => stepTo(item.activeIdx - 1);
+            item.prevBtn.addEventListener("click", onPrev);
+            this.listeners.push(() => item.prevBtn.removeEventListener("click", onPrev));
+          }
+
+          if (item.nextBtn) {
+            const onNext = () => stepTo(item.activeIdx + 1);
+            item.nextBtn.addEventListener("click", onNext);
+            this.listeners.push(() => item.nextBtn.removeEventListener("click", onNext));
+          }
+
+          if (item.viewport) {
+            const onViewportClick = () => {
+              const sel = window.getSelection ? String(window.getSelection()).trim() : "";
+              if (!sel) stepTo(item.activeIdx + 1);
+            };
+            item.viewport.addEventListener("click", onViewportClick);
+            this.listeners.push(() => item.viewport.removeEventListener("click", onViewportClick));
+          }
+>>>>>>> Stashed changes
         });
       }
 
@@ -6345,6 +6504,7 @@
       updateAll() {
         const isDesktop = window.innerWidth > 960 && !this.reducedMotion;
         const now = Date.now();
+<<<<<<< Updated upstream
 
         this.items.forEach((item) => {
           if (!isDesktop || now < item.manualLockUntil || !item.track) return;
@@ -6355,6 +6515,17 @@
           const travel = Math.max(1, rect.height - stickyH);
           const scrolled = stickyTop - rect.top;
           const progress = Math.max(0, Math.min(0.9999, scrolled / travel));
+=======
+        const vh = Math.max(1, window.innerHeight);
+
+        this.items.forEach((item) => {
+          if (!isDesktop || now < item.manualLockUntil || !item.row) return;
+          const rect = item.row.getBoundingClientRect();
+          if (rect.bottom < 0 || rect.top > vh) return;
+          const startY = vh * 0.72;
+          const endY = vh * 0.14;
+          const progress = Math.max(0, Math.min(0.9999, (startY - rect.top) / Math.max(1, startY - endY)));
+>>>>>>> Stashed changes
           const targetIdx = Math.floor(progress * item.cards.length);
           if (targetIdx !== item.activeIdx) {
             this.setActive(item, targetIdx);
@@ -6627,12 +6798,20 @@
                           <span>${esc(p.tag || p.d)}</span>
                         </div>
 
+<<<<<<< Updated upstream
+=======
+                        <h3 style="margin:0; font-size:1.32rem; line-height:1.25;">${esc(p.t)}</h3>
+
+>>>>>>> Stashed changes
                         <div class="proj-preview-box">
                           <div class="proj-preview-top">
                             <span>ARCHITECTURE // ${num}</span>
                             <span>${esc(p.d)}</span>
                           </div>
+<<<<<<< Updated upstream
                           <div style="font-family:var(--disp); font-size:1.25rem; font-weight:700; color:var(--tx); line-height:1.25;">${esc(p.t)}</div>
+=======
+>>>>>>> Stashed changes
                           <div class="proj-preview-steps">
                             ${p.pipeline
                               .map(
@@ -6643,7 +6822,10 @@
                           </div>
                         </div>
 
+<<<<<<< Updated upstream
                         <h3 style="margin:4px 0 0; font-size:1.35rem;">${esc(p.t)}</h3>
+=======
+>>>>>>> Stashed changes
                         ${chips(p.tech)}
                         <div class="proj-callout-strip">${esc(p.s)}</div>
                         ${
@@ -6655,17 +6837,29 @@
                         }
                       </div>
 
+<<<<<<< Updated upstream
                       <div class="proj-right-track" data-proj-track="${idx}" style="--q-count: ${qList.length};">
+=======
+                      <div class="proj-right-track" data-proj-track="${idx}">
+>>>>>>> Stashed changes
                         <div class="proj-q-sticky">
                           <div class="proj-q-head">
                             <span class="proj-q-counter" data-proj-counter>Q 01 / 0${qList.length}</span>
                             <div class="proj-q-pills" role="group" aria-label="Project ${num} questions">
+<<<<<<< Updated upstream
+=======
+                              <button type="button" class="proj-q-pill" data-proj-prev aria-label="Previous question">‹</button>
+>>>>>>> Stashed changes
                               ${qList
                                 .map(
                                   (_q, qi) => `
                                 <button type="button" class="proj-q-pill ${qi === 0 ? "is-active" : ""}" data-proj-pill="${qi}" aria-pressed="${qi === 0}">0${qi + 1}</button>`
                                 )
                                 .join("")}
+<<<<<<< Updated upstream
+=======
+                              <button type="button" class="proj-q-pill" data-proj-next aria-label="Next question">›</button>
+>>>>>>> Stashed changes
                             </div>
                           </div>
 
@@ -6681,7 +6875,11 @@
                               .join("")}
                           </div>
 
+<<<<<<< Updated upstream
                           <span class="proj-q-hint">Scroll to step through questions · or select 01–0${qList.length}</span>
+=======
+                          <span class="proj-q-hint">Click card, use 01–0${qList.length}, or scroll to browse questions</span>
+>>>>>>> Stashed changes
                         </div>
                       </div>
                     </article>`;
